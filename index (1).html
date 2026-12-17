@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VoltX</title>
+<meta name="description" content="VoltX builds ready-made robots, assembles robots and devices, and turns ideas into working models in Rajamahendravaram.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f5f7ff;--card:#fff;--ink:#0d1440;--muted:#55608a;--blue:#2f4bff;--orange:#ff7a1a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:Sora,system-ui,sans-serif;line-height:1.15;margin:0;text-wrap:balance}
+.in{max-width:960px;margin:auto;padding-inline:20px}
+nav{position:sticky;top:0;background:#fffffff0;border-bottom:1px solid #e2e6fb;z-index:2}
+nav .in{display:flex;justify-content:space-between;align-items:center;padding-block:12px}
+.logo{font-size:1.5rem;font-weight:800}.logo b{color:var(--blue)}
+a.btn,button{display:inline-block;background:var(--orange);color:var(--ink);border:0;border-radius:99px;padding:12px 22px;font:600 1rem Inter,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+.hero{background:var(--blue);color:#fff;border-radius:0 0 32px 32px;overflow:hidden}
+.hero .in{padding-block:56px 0;text-align:center}
+h1{font-size:clamp(2.3rem,9vw,4.2rem);font-weight:800}
+.hero p{max-width:46ch;margin:16px auto 24px;color:#e3e7ff}
+.road{position:relative;height:150px;margin-top:24px;border-bottom:6px solid #fff}
+.car{position:absolute;bottom:0;left:0;width:130px;animation:drive 4s ease-in-out infinite alternate}
+.wall{position:absolute;right:0;bottom:0;width:36px;height:100px;background:var(--orange);border-radius:8px 8px 0 0}
+@keyframes drive{to{left:calc(100% - 190px)}}
+@media (prefers-reduced-motion:reduce){.car{animation:none;left:30%}html{scroll-behavior:auto}}
+section{padding-block:56px 0}
+h2{font-size:1.9rem;margin-bottom:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border-radius:20px;padding:24px;box-shadow:0 8px 24px #2f4bff14}
+.card svg{width:48px;height:48px;fill:none;stroke:var(--blue);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.card p{color:var(--muted);margin:8px 0 0}
+.card h3{margin-top:12px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.steps li::before{content:counter(s);flex:none;width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:600}
+.box{background:var(--ink);color:#fff;border-radius:24px;padding:28px}
+.box p{color:#c5cbf0}
+textarea{display:block;width:100%;min-height:120px;border:0;border-radius:14px;padding:14px;font:inherit;margin:14px 0}
+:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
+footer{text-align:center;color:var(--muted);padding:40px 20px}
+</style>
+</head>
+<body>
+<nav><div class="in"><div class="logo">Volt<b>X</b></div><a class="btn" href="#idea">Share idea</a></div></nav>
+<header class="hero"><div class="in">
+<h1>We build robots from your ideas</h1>
+<p>Ready-made robots, assembly and custom models from Rajamahendravaram.</p>
+<a class="btn" href="#services">See what we do</a>
+<div class="road" aria-hidden="true">
+<svg class="car" viewBox="0 0 130 80"><rect x="8" y="28" width="96" height="32" rx="10" fill="#fff"/><rect x="88" y="8" width="30" height="24" rx="6" fill="#fff"/><circle cx="97" cy="20" r="5" fill="#0d1440"/><circle cx="110" cy="20" r="5" fill="#0d1440"/><circle cx="32" cy="63" r="15" fill="#0d1440" stroke="#ff7a1a" stroke-width="4"/><circle cx="82" cy="63" r="15" fill="#0d1440" stroke="#ff7a1a" stroke-width="4"/></svg>
+<div class="wall"></div></div>
+</div></header>
+<main class="in">
+<section id="services"><h2>What we do</h2><div class="grid">
+<div class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="16" width="28" height="24" rx="6"/><path d="M24 16V8M18 26h.1M30 26h.1M19 33h10"/></svg><h3>Ready-made robots</h3><p>Pre-built robots you can power on and use.</p></div>
+<div class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="14" width="20" height="20" rx="3"/><path d="M19 14V6M29 14V6M19 42v-8M29 42v-8M14 19H6M14 29H6M42 19h-8M42 29h-8"/></svg><h3>Assembly</h3><p>Bring your parts or kit. We wire, solder and program it.</p></div>
+<div class="card"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M18 34c-5-3-8-8-8-14a14 14 0 0128 0c0 6-3 11-8 14zM19 40h10M21 45h6"/></svg><h3>Idea to reality</h3><p>Tell us your idea. We turn it into a working model.</p></div>
+</div></section>
+<section><h2>How it works</h2><ol class="steps"><li>Tell us your idea</li><li>Agree on price, deadline and design ownership</li><li>Pay an advance for parts</li><li>We build, test and hand over</li></ol></section>
+<section><h2>Now building</h2><div class="card"><h3 style="margin:0">Obstacle-avoiding car</h3><p>Arduino, ultrasonic sensor and two motors. Work in progress.</p></div></section>
+<section id="idea"><div class="box"><h2>Got an idea?</h2><p>Write it and copy the message. Our contact number is coming soon.</p>
+<textarea id="t" aria-label="Your idea" placeholder="Example: a robot that waters my plants"></textarea>
+<button id="c">Copy message</button> <span id="s" role="status"></span></div></section>
+</main>
+<footer>VoltX, Rajamahendravaram, Andhra Pradesh</footer>
+<script>
+const t=document.getElementById('t'),s=document.getElementById('s');
+document.getElementById('c').onclick=()=>{
+ if(!t.value.trim()){s.textContent='Write your idea first.';t.focus();return}
+ const fail=()=>{t.select();s.textContent='Text selected. Copy it manually.'};
+ try{navigator.clipboard.writeText('Hi VoltX, my idea: '+t.value.trim()).then(()=>s.textContent='Copied',fail)}catch(e){fail()}
+};
+</script>
+</body>
+</html>
